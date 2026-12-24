@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#260d16">
+<title>开得联邀请函</title>
+<meta name="description" content="每一步攀登，都值得铭记。诚邀你共赴周年盛典。">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="splash" id="splash">
+  <div class="stage-photo"></div><div class="vignette"></div>
+  <div class="splash-brand"><span class="little-star">✦</span> ANNIVERSARY CELEBRATION</div>
+  <div class="cover">
+    <div class="cover-border"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></div>
+    <div class="cover-top"><span></span> 年总&周年晚会 <span></span></div>
+    <div class="ornament">✧</div>
+    <h1>攀登新篇</h1>
+    <div class="cover-sub">TOGETHER, WE SHINE</div>
+    <div class="cover-rule"></div>
+    <p class="cover-greeting">致<span id="coverName">亲爱的伙伴</span></p>
+    <p class="cover-note">有一份特别的邀请，正等待你亲手开启。</p>
+    <button class="seal" id="openInvite" type="button" aria-label="开启周年盛典邀请函"><span>✦</span><strong>启</strong><small>OPEN</small></button>
+    <p class="tap">轻触火漆印章，开启邀请函</p>
+  </div>
+</div>
+<main id="main" inert>
+  <section class="hero" id="home">
+    <div class="stage-photo"></div><div class="vignette"></div>
+    <div class="hero-content">
+      <div class="eyebrow"><span></span> ANNIVERSARY GALA <span></span></div>
+      <p class="salutation" id="salutation">亲爱的伙伴，诚邀你</p>
+      <h2>攀登新篇</h2>
+      <p class="hero-description">时光有印，攀登有光。<br>为所有并肩奋斗的我们而闪耀。</p>
+      <div class="hero-date">2026.12.29 14:00</div>
+      <a class="gold-button" href="#event">赴约盛典</a>
+    </div>
+    <a class="scroll-cue" href="#event">向下探索 <span>⌄</span></a>
+  </section>
+  <section class="section event" id="event">
+    <div class="section-intro reveal"><div class="eyebrow"><span></span> THE MOMENT <span></span></div><h2>相聚，就在此刻</h2><p>让我们暂别忙碌，将掌声与祝福献给彼此。</p></div>
+    <div class="countdown reveal" aria-label="盛典倒计时">
+      <div><strong id="days">23</strong><span>天 DAYS</span></div><b>:</b><div><strong id="hours">03</strong><span>时 HOURS</span></div><b>:</b><div><strong id="minutes">17</strong><span>分 MINS</span></div><b>:</b><div><strong id="seconds">29</strong><span>秒 SECS</span></div>
+    </div>
+    <p class="countdown-caption" id="countdownCaption">距离盛典开启</p>
+    <div class="details reveal">
+      <div class="detail"><span class="detail-icon">◷</span><div><small>活动时间</small><strong>2026 年 12 月 29 日 · 星期二</strong><p>入场时间 13:50-13:55</p></div></div>
+      <div class="detail"><span class="detail-icon">◇</span><div><small>活动地点</small><strong>4产401报告厅</strong></div></div>
+      <div class="detail"><span class="detail-icon">✧</span><div><small>着装建议</small><strong>商务休闲</strong></div></div>
+          </div>
+  </section>
+  <section class="section schedule" id="schedule">
+    <div class="section-intro reveal"><div class="eyebrow"><span></span> THE EVENING <span></span></div><h2>时间安排</h2></div>
+    <div class="timeline reveal">
+      <article><time>13:50-13:55</time><i></i><div><h3>入场签到</h3></div></article>
+      <article><time>14:00-16:00</time><i></i><div><h3>事业部年总</h3></div></article>
+      <article><time>16:00-16:30</time><i></i><div><h3>主题打卡拍照</h3></div></article>
+      <article><time>18:00-20:00</time><i></i><div><h3>五周年晚会</h3></div></article>
+    </div>
+  </section>
+  <section class="section wish-section" id="wish">
+    <div class="section-intro reveal"><div class="eyebrow"><span></span> MAKE A WISH <span></span></div><h2>点亮一个新愿望</h2><p>选择属于你的年度关键词，让美好在此刻绽放。</p></div>
+    <div class="wish-grid reveal" role="group" aria-label="年度关键词">
+      <button data-wish="攀登"><span>✦</span>攀登</button><button data-wish="热爱"><span>✺</span>热爱</button><button data-wish="突破"><span>✧</span>突破</button><button data-wish="成长"><span>✿</span>成长</button>
+    </div>
+    <div id="wishResult" class="wish-result" aria-live="polite">点击一枚星光，收获专属祝福</div>
+    <button id="firework" class="outline-button">为周年盛典放一束烟花</button>
+  </section>
+  <footer><span class="footer-star">✦</span><h2>感恩攀登 · 共赴未来</h2><p>TOGETHER, WE SHINE.</p><div class="footer-actions"><button class="outline-button" id="share">复制邀请链接</button><button class="outline-button" id="replay">重温开启仪式</button></div></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

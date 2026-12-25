@@ -18,7 +18,7 @@ const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecti
 const EVENT=new Date("2026-12-29T14:00:00+08:00");
 function updateCountdown(){let s=Math.max(0,Math.floor((EVENT-Date.now())/1000)),d=Math.floor(s/86400);const vals=[d,Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];["days","hours","minutes","seconds"].forEach((x,i)=>$("#"+x).textContent=String(vals[i]).padStart(2,"0"));if(EVENT<=Date.now())$("#countdownCaption").textContent="活动已开始";}
 updateCountdown();setInterval(updateCountdown,1000);
-const wishes={攀登:"愿每一次攀登，都让未来的每一步更有光。",热爱:"愿你永远热爱所做之事，也永远被热爱温柔以待。",突破:"愿你每一次勇敢出发，都遇见更闪耀的自己。",成长:"愿每一步积累，都成为通往更好未来的力量。"};
+const wishes={相聚:"愿每一次相聚，都成为未来值得回味的光。",热爱:"愿你永远热爱所做之事，也永远被热爱温柔以待。",突破:"愿你每一次勇敢出发，都遇见更闪耀的自己。",成长:"愿每一步积累，都成为通往更好未来的力量。"};
 $$("[data-wish]").forEach(btn=>btn.addEventListener("click",()=>{$$("[data-wish]").forEach(b=>{b.classList.toggle("selected",b===btn);b.setAttribute("aria-pressed",b===btn?"true":"false");});$("#wishResult").textContent=wishes[btn.dataset.wish];const r=btn.getBoundingClientRect();burst(r.x+r.width/2,r.y+r.height/2,55);}));
 $("#firework").addEventListener("click",()=>{burst(w*.5,h*.34,110);setTimeout(()=>burst(w*.24,h*.46,75),190);setTimeout(()=>burst(w*.77,h*.38,85),390);toast("周年快乐，愿我们一起闪耀！");});
 $("#share").addEventListener("click",async()=>{try{let url=new URL(location.href);url.hash="";url.search="";if(navigator.clipboard){await navigator.clipboard.writeText(url.href);toast("邀请链接已复制（预览链接）");}else{prompt("复制以下邀请链接",url.href);}}catch{prompt("复制以下邀请链接",location.href.split("#")[0]);}});
